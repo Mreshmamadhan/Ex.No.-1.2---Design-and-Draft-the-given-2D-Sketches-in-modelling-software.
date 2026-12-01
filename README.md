@@ -10,28 +10,27 @@
  4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
  
  ## PROCEDURE
- 1.	Open new file and then select sketch icon.
- 2.	Select the plane for sketching. 
- 3.	Use sketching features (line, circle, arc, rectangle, polygon, etc.,) to draw the given sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232594-2187c1c1-4e85-437f-99f7-263bb1a3e968.png)
- 4.	Use sketch modifying features (cut, trim, mirror, move, etc.,) to edit the sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232771-48e6582d-4410-430a-a9d4-70e400255580.png)
- 
- 5.	Use inspect feature to measure the dimensions of sketch.
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232845-1608e574-732c-44b2-9921-39e920b70e2e.png)
- 
- 6.	After finishing the sketch use finish sketch option to finalize the sketch.
- ![image](https://user-images.githubusercontent.com/113594316/198232907-8275f39c-9031-4cf4-b0c4-8eb568e477ab.png)
- 7.	After finishing the sketch switch to drawing mode to plot the sketch in ISO standard
- 
- ![image](https://user-images.githubusercontent.com/113594316/198232997-7172a35b-79a2-45e4-88a3-5e741b4d90ce.png)
- 
- ![image](https://user-images.githubusercontent.com/113594316/198233011-28615257-fc2b-4c81-852a-49722c948e07.png)
- 
- 
+1. Choose new file choose front view 
+2. Draw a horizontal line using line in create menu  of measure 60mm both upward and downward
+3. <img width="717" height="577" alt="Screenshot 2026-11-29 182901" src="https://github.com/user-attachments/assets/8a5cb120-5031-4b58-ae22-3139c68b1b6f" />
+
+4. Draw a vertical line of of measure 70 and line of measure of 50 at the bottom 
+5. Draw a circle (sketch- create- circle- centre diameter circle)  of radius 16 
+6. Draw a circle (sketch- create- circle- centre diameter circle)  of radius 21 
+7. Draw a circle (sketch- create- circle- centre diameter circle)  of radius 32 
+8. Draw a circle (sketch- create- circle- centre diameter circle)  of radius 40
+9. <img width="652" height="538" alt="Screenshot 2026-11-29 182540" src="https://github.com/user-attachments/assets/43fd44b9-7491-4ec5-98fd-8c6ccbfd3b49" />
+
+10. Draw all this circles at same mid point 
+11. Draw a line in between the 2nd and 3rd circle like a rectangle of with 6mm 
+12. Using circular pattern make a pattern of count 6 then trim the  each of rectangle 
+13. Draw a circle (sketch- create- circle- centre diameter circle)  of radius 15 and 21 at a same centre on bottom left  
+14. Draw a two circle at same point of radius 15 and 21 at the vertical line of 70mm 
+15. Draw a line joining the two circles  
+16. Draw a circle of radius 20mm using tangent option join that circle in the mid of center circle and lower circle then trim it
+17. Mirror all the lower lines upward using mirror option in create menu 
+18. Mirror all objects in opposite side  
+19. Then exture it
  ## SKETCH
  ![image](https://user-images.githubusercontent.com/113594316/198233336-dd9f5c19-481b-486a-928a-99c32a732f89.png)
 
